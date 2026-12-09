@@ -1,26 +1,31 @@
 # Dcore Lab
 
-A static, single-page website for Dcore Lab. The site is served directly from `index.html`; no framework, package installation, or build step is required.
+Dcore Lab's existing responsive website is served through a Next.js App Router route. The original `index.html` remains the source of the complete design and interactions, so the visual layout and current hash-based pages remain unchanged.
+
+## Run locally
+
+Requires Node.js 20.9 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+Open <http://localhost:3000>. To create and run a production build:
+
+```sh
+npm run build
+npm start
+```
 
 ## Deploy to Vercel
 
-1. Import `dcorelab/dec` into your Vercel account.
-2. Select **Other** as the framework preset if Vercel does not detect it automatically.
-3. Leave the build command empty and set the output directory to `.` (the repository root).
-4. Deploy. The included `vercel.json` applies basic security headers.
+Import `dcorelab/dec` into Vercel. The project is configured for the Next.js framework; Vercel will install dependencies and run `next build` automatically. Use Node.js 20.x or newer in the project settings.
 
-You can also deploy from the repository root with the Vercel CLI:
+## Contact form
 
-```sh
-vercel
-```
+The existing enquiry form expects the `window.claude` database/user integration, which is not supplied by a normal Next.js/Vercel deployment. The site can be deployed, but the form will not deliver enquiries until it is connected to and tested with a backend or form provider. Do not rely on it for real enquiries until that is done.
 
-For production deployment:
+## Note about this migration
 
-```sh
-vercel --prod
-```
-
-## Important: enquiry form
-
-The contact form currently depends on the `window.claude` database/user integration, which is not provided by a plain Vercel static deployment. The rest of the site can deploy as-is, but enquiries will not be delivered until the form is connected to a backend or a form service. Do not collect real customer enquiries until that integration is configured and tested.
+This setup brings the site under Next.js without redesigning it. The original page remains HTML served by a Next.js route; its in-page sections continue using the existing hash navigation. The page content has not yet been rewritten into individual React components or separate URL routes.
