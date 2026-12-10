@@ -5,9 +5,8 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 /**
- * Serve the original, complete site document through Next.js. The existing
- * site uses hash-based page navigation, so serving the unchanged document
- * preserves every page and interaction without introducing visual changes.
+ * Serve the complete supplied Dcore Lab design from the repository snapshot.
+ * This keeps every section, hash page, style and interaction unchanged.
  */
 export async function GET() {
   const html = await readFile(join(process.cwd(), "index.html"), "utf8");
