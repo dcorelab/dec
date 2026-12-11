@@ -28,14 +28,13 @@ main{overflow-x:clip}.curl{position:relative;z-index:1;overflow:hidden;backgroun
 footer{position:relative;z-index:1;overflow:hidden;background:#0B1120;border-top:1px solid var(--line);padding:80px 0 24px;color:var(--tx2);font-size:14px}.fcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:32px 36px;margin-bottom:64px;border:1px solid var(--line);border-radius:16px}.fcta h3{font-size:28px;color:var(--tx)}.fl{max-width:34ch;margin:14px 0 0;line-height:1.6}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}@media(max-width:800px){.fg{grid-template-columns:1fr 1fr}}footer b{color:var(--tx);display:block;margin-bottom:8px;font-family:'Space Grotesk'}footer a{display:block;padding:2px 0}.fb{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px}.wm{position:relative;z-index:1;overflow:hidden;font:700 clamp(64px,17vw,240px)/.9 'Space Grotesk';letter-spacing:-.05em;text-align:center;background:linear-gradient(90deg,#7C3AED,#2563EB 40%,#06B6D4 65%,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent;padding:24px 0 8px;white-space:nowrap}
 .fm label{display:block;margin-bottom:14px;font:600 13px Manrope;color:var(--tx2)}.fm input,.fm select,.fm textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;font:400 15px Inter}.fm textarea{resize:vertical}.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.f2{grid-template-columns:1fr}}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.fm .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.err{color:#DC2626;min-height:22px;margin:4px 0 12px!important;font-size:14px}.hl{opacity:0;transform:translateY(14px);animation:in .8s .1s forwards}@keyframes in{to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hl{opacity:1;transform:none}}
 </style>
-<style id="neutral-theme-particles-footer">
+<style id="neutral-theme-footer">
 :root{--bg:#F7F7F5;--bg2:#EEEEED;--bg3:#E5E5E4;--surf:#FFFFFF;--ac:#4B5563;--ac2:#111827;--hi:#374151;--tx:#171717;--tx2:#52525B;--line:#D4D4D8;--glass:rgba(255,255,255,.9)}
 @media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F7F7F5;--bg2:#EEEEED;--bg3:#E5E5E4;--surf:#FFFFFF;--ac:#4B5563;--ac2:#111827;--hi:#374151;--tx:#171717;--tx2:#52525B;--line:#D4D4D8;--glass:rgba(255,255,255,.9)}}
 :root[data-theme="dark"]{--bg:#111113;--bg2:#1B1B1F;--bg3:#26262B;--surf:#202024;--ac:#9CA3AF;--ac2:#E5E7EB;--hi:#D1D5DB;--tx:#F9FAFB;--tx2:#D1D5DB;--line:rgba(212,212,216,.2);--glass:rgba(24,24,27,.9)}
 :root[data-theme="light"]{--bg:#F7F7F5;--bg2:#EEEEED;--bg3:#E5E5E4;--surf:#FFFFFF;--ac:#4B5563;--ac2:#111827;--hi:#374151;--tx:#171717;--tx2:#52525B;--line:#D4D4D8;--glass:rgba(255,255,255,.9)}
 body{background:radial-gradient(ellipse at 12% 8%,rgba(107,114,128,.09),transparent 38%),radial-gradient(ellipse at 90% 46%,rgba(75,85,99,.07),transparent 34%),var(--bg);background-attachment:fixed;color:var(--tx)}
 .bgfx i:nth-of-type(1){background:#6B7280;opacity:.13}.bgfx i:nth-of-type(2){background:#374151;opacity:.12}.bgfx i:nth-of-type(3){background:#8B5CF6;opacity:.11}
-#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero{background:radial-gradient(520px circle at 78% 45%,rgba(139,92,246,.09),transparent 70%),radial-gradient(420px circle at 92% 75%,rgba(55,65,81,.08),transparent 70%),radial-gradient(var(--line) .8px,transparent 1.2px) 0 0/24px 24px}
 nav a[aria-current]{color:#6D28D9;background:rgba(139,92,246,.12)}
 .btn.p,.btn.p:hover{background:linear-gradient(135deg,#5B21B6,#7C3AED);border-color:transparent;color:#fff}
@@ -43,7 +42,16 @@ nav a[aria-current]{color:#6D28D9;background:rgba(139,92,246,.12)}
 .curl[data-tone="light"]{background:#F7F7F5;color:#27272A;border-color:#D4D4D8}
 .curl[data-tone="light"] .mt i{color:#7C3AED}
 .hero{isolation:isolate}
-.hero-rain{position:absolute;inset:0;z-index:0;width:100%;height:100%;pointer-events:none}
+.hero-art{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.hero-art svg{position:absolute;width:min(76vw,980px);height:auto;max-height:125%;right:-8%;top:50%;transform:translateY(-50%);opacity:.74}
+.hero-orbit{transform-box:view-box;transform-origin:650px 350px;animation:orbit-turn 90s linear infinite}
+.hero-core{transform-box:fill-box;transform-origin:center;animation:core-pulse 7s ease-in-out infinite alternate}
+.hero-node{transform-box:fill-box;transform-origin:center;animation:node-pulse 3.2s ease-in-out infinite alternate}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+@keyframes core-pulse{to{opacity:.68;transform:scale(1.035)}}
+@keyframes node-pulse{to{opacity:.42;transform:scale(.72)}}
+@media(max-width:700px){.hero-art svg{width:125vw;max-width:none;right:-57%;opacity:.48}}
+@media(prefers-reduced-motion:reduce){.hero-orbit,.hero-core,.hero-node{animation:none}}
 .plp{background:#27272A;color:#F4F4F5}.lp span{border-color:rgba(244,244,245,.4)}
 .art{background:linear-gradient(135deg,rgba(107,114,128,.12),rgba(55,65,81,.08))}
 .art svg{filter:grayscale(1)}
@@ -79,7 +87,33 @@ nav a[aria-current]{color:#6D28D9;background:rgba(139,92,246,.12)}
 </header>
 <main>
 <div class="view" id="v-home" data-t="Home">
-<section class="pg hero"><canvas class="hero-rain" id="hero-rain" aria-hidden="true"></canvas><div class="wrap hgrid"><div><h1 class="hl">We Build Technology. We Drive Growth.</h1><p class="lead hl">Dcore Lab transforms ambitious ideas into scalable digital products through innovative engineering, intelligent automation and result-driven digital marketing.</p><div class="row hl"><a class="btn p" href="#contact">Start Your Project</a><a class="btn w" href="#work">Explore Our Work</a><a href="#contact" style="color:var(--hi);font-weight:600;align-self:center;font-size:14px">Quick enquiry</a></div></div>
+<section class="pg hero">
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 1000 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="orb-glow"><stop stop-color="#8B5CF6" stop-opacity=".2"/><stop offset=".62" stop-color="#8B5CF6" stop-opacity=".045"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb-core" cx="0" cy="0" r="1" gradientTransform="matrix(178 158 -158 178 614 289)" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".78"/><stop offset=".4" stop-color="#C4B5FD" stop-opacity=".2"/><stop offset="1" stop-color="#52525B" stop-opacity=".04"/></radialGradient>
+<linearGradient id="orb-line" x1="260" y1="190" x2="915" y2="510" gradientUnits="userSpaceOnUse"><stop stop-color="#A78BFA" stop-opacity="0"/><stop offset=".48" stop-color="#8B5CF6" stop-opacity=".58"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+<linearGradient id="orb-muted" x1="392" y1="165" x2="885" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#71717A" stop-opacity="0"/><stop offset=".5" stop-color="#71717A" stop-opacity=".34"/><stop offset="1" stop-color="#A1A1AA" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="650" cy="350" r="315" fill="url(#orb-glow)"/>
+<g class="hero-orbit" stroke-linecap="round">
+<ellipse cx="650" cy="350" rx="340" ry="118" transform="rotate(-24 650 350)" stroke="url(#orb-line)" stroke-width="1.2"/>
+<ellipse cx="650" cy="350" rx="292" ry="162" transform="rotate(32 650 350)" stroke="url(#orb-muted)" stroke-width="1"/>
+<ellipse cx="650" cy="350" rx="220" ry="90" transform="rotate(-58 650 350)" stroke="url(#orb-line)" stroke-opacity=".52"/>
+<path d="M336 454c103-197 218-270 348-221 91 35 132 120 265 111" stroke="url(#orb-muted)" stroke-width="1"/>
+<circle class="hero-node" cx="348" cy="311" r="4" fill="#8B5CF6"/>
+<circle class="hero-node" cx="913" cy="412" r="3.5" fill="#38BDF8" style="animation-delay:.9s"/>
+<circle class="hero-node" cx="655" cy="108" r="3" fill="#F59E0B" style="animation-delay:1.6s"/>
+</g>
+<g class="hero-core" stroke-linecap="round">
+<circle cx="650" cy="350" r="144" fill="url(#orb-core)" stroke="#A78BFA" stroke-opacity=".32"/>
+<ellipse cx="650" cy="350" rx="144" ry="48" stroke="#A78BFA" stroke-opacity=".34"/>
+<ellipse cx="650" cy="350" rx="144" ry="94" transform="rotate(58 650 350)" stroke="#71717A" stroke-opacity=".22"/>
+<ellipse cx="650" cy="350" rx="144" ry="94" transform="rotate(-58 650 350)" stroke="#71717A" stroke-opacity=".22"/>
+<path d="M514 350h272M535 289h230M535 411h230" stroke="#A1A1AA" stroke-opacity=".18"/>
+</g>
+</svg></div>
+<div class="wrap hgrid"><div><h1 class="hl">We Build Technology. We Drive Growth.</h1><p class="lead hl">Dcore Lab transforms ambitious ideas into scalable digital products through innovative engineering, intelligent automation and result-driven digital marketing.</p><div class="row hl"><a class="btn p" href="#contact">Start Your Project</a><a class="btn w" href="#work">Explore Our Work</a><a href="#contact" style="color:var(--hi);font-weight:600;align-self:center;font-size:14px">Quick enquiry</a></div></div>
 <div class="stage" aria-label="Sample system architecture and dashboard preview"><div class="layer l1"><b>Experience</b>Next.js, React, TypeScript</div><div class="layer l2"><b>Application</b>Node.js, REST APIs, Redis</div><div class="layer l3"><b>Data</b>PostgreSQL, Prisma</div><div class="dash"><div class="dh"><span>Sample dashboard preview</span><b>Demo data</b></div><div class="tabs" role="group" aria-label="Dashboard view"><button aria-pressed="true" data-v="0" type="button">Leads</button><button aria-pressed="false" data-v="1" type="button">Projects</button><button aria-pressed="false" data-v="2" type="button">Traffic</button></div><div class="spark" id="spark" aria-hidden="true"></div></div></div></div></section>
 <section class="sec"><div class="wrap split"><h2>Engineering first, marketing with intent.</h2><div><p>Dcore Lab is a technology and digital marketing company founded by Subhadip Dey. We build web platforms, custom software, mobile apps and automation, then help the product find its audience.</p><p>One team covers design, backend, cloud and growth, so the people who build your product also understand how it will be found, used and paid for.</p><a class="btn" href="#about">About Dcore Lab</a></div></div></section>
 <div class="plp"><p>Technologies and platforms we build with and integrate</p><div class="lpw"><div class="lp" id="lp"></div></div></div>
@@ -131,53 +165,6 @@ nav a[aria-current]{color:#6D28D9;background:rgba(139,92,246,.12)}
     <div class="footer-bottom"><p>© 2026 Dcore Lab. All rights reserved.</p><button class="btn" id="totop" type="button">Back to top ↑</button></div>
   </div>
 </footer>
-<script>
-(function(){
-  var canvas=document.getElementById('hero-rain'),context=canvas&&canvas.getContext('2d');
-  if(!canvas||!context)return;
-  var hero=canvas.parentElement,drops=[],width=0,height=0,frame=0,lastTime=0,visible=!document.hidden,reduced=window.matchMedia('(prefers-reduced-motion: reduce)'),colors=[[124,58,237],[14,165,233],[16,185,129],[245,158,11],[236,72,153]];
-  function makeDrop(randomY){return{x:Math.random()*width,y:randomY?Math.random()*height:-Math.random()*height,length:8+Math.random()*15,speed:45+Math.random()*75,hue:colors[Math.floor(Math.random()*colors.length)],alpha:.35+Math.random()*.3}}
-  function resize(){
-    var ratio=Math.min(window.devicePixelRatio||1,1.5);
-    var bounds=hero.getBoundingClientRect();
-    width=bounds.width;height=bounds.height;
-    canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
-    context.setTransform(ratio,0,0,ratio,0,0);
-    var count=Math.min(42,Math.max(12,Math.floor(width/30)));
-    drops=Array.from({length:count},function(){return makeDrop(true)});
-    draw();
-  }
-  function draw(){
-    context.clearRect(0,0,width,height);
-    drops.forEach(function(drop){
-      var rgb=drop.hue,gradient=context.createLinearGradient(drop.x,drop.y,drop.x,drop.y+drop.length);
-      gradient.addColorStop(0,'rgba('+rgb.join(',')+',0)');
-      gradient.addColorStop(1,'rgba('+rgb.join(',')+','+drop.alpha+')');
-      context.strokeStyle=gradient;context.lineWidth=1;
-      context.beginPath();context.moveTo(drop.x,drop.y);context.lineTo(drop.x,drop.y+drop.length);context.stroke();
-      context.beginPath();context.arc(drop.x,drop.y+drop.length,1.5,0,Math.PI*2);
-      context.fillStyle='rgba('+rgb.join(',')+','+(drop.alpha+.15)+')';context.fill();
-    });
-  }
-  function animate(time){
-    if(!visible||reduced.matches)return;
-    var delta=Math.min((time-lastTime)/1000,.05);
-    lastTime=time;
-    drops.forEach(function(drop){
-      drop.y+=drop.speed*delta;
-      if(drop.y>height)Object.assign(drop,makeDrop(false));
-    });
-    draw();frame=window.requestAnimationFrame(animate);
-  }
-  function start(){window.cancelAnimationFrame(frame);lastTime=0;if(visible&&!reduced.matches)frame=window.requestAnimationFrame(animate);else draw()}
-  window.addEventListener('resize',resize,{passive:true});
-  document.addEventListener('visibilitychange',function(){visible=!document.hidden;start()});
-  reduced.addEventListener('change',start);
-  window.addEventListener('hashchange',function(){visible=!document.hidden&&!hero.closest('.view').hidden;start()});
-  if('IntersectionObserver'in window){new IntersectionObserver(function(entries){visible=!document.hidden&&entries[0].isIntersecting;if(visible)resize();start()}).observe(hero)}
-  resize();start();
-})();
-</script>
 <script>
 (function(){var root=document.documentElement,$=function(i){return document.getElementById(i)};try{root.dataset.theme=localStorage.getItem('dl-theme')||'light'}catch(e){root.dataset.theme='light'}$('theme').onclick=function(){var n=getComputedStyle(root).colorScheme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('dl-theme',n)}catch(e){}};var nav=$('nav'),bg=$('bg'),mb=$('mb'),dd=$('dd');function closeAll(){nav.classList.remove('open');dd.classList.remove('open');bg.setAttribute('aria-expanded','false');mb.setAttribute('aria-expanded','false')}bg.onclick=function(){nav.classList.toggle('open');bg.setAttribute('aria-expanded',nav.classList.contains('open'))};mb.onclick=function(e){e.stopPropagation();dd.classList.toggle('open');mb.setAttribute('aria-expanded',dd.classList.contains('open'))};document.addEventListener('click',function(e){if(!e.target.closest('.more'))dd.classList.remove('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
 var views=[].slice.call(document.querySelectorAll('.view')),links=[].slice.call(document.querySelectorAll('[data-r]'));function route(){var v=$('v-'+(location.hash||'#home').slice(1))||$('v-home'),h=v.id.slice(2);views.forEach(function(x){x.hidden=x!==v});links.forEach(function(a){if(a.dataset.r===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.title=(h==='home'?'Dcore Lab':v.dataset.t+' | Dcore Lab');closeAll();scrollTo(0,0);curlAll()}addEventListener('hashchange',route);
