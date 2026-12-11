@@ -17,9 +17,9 @@ export async function GET() {
     <meta name="twitter:card" content="summary">
     <meta name="twitter:image" content="https://dcorelab.com/assets/logo.png">
     <style id="dcore-branding">
-      :root[data-theme="dark"]{color-scheme:dark;--bg:#10091D;--bg2:#190C2A;--bg3:#24113D;--surf:#1C1230;--ac:#8B5CF6;--ac2:#A78BFA;--hi:#D8C6FF;--tx:#FFFFFF;--tx2:#E0D6EF;--line:rgba(196,164,255,.2);--glass:rgba(24,13,43,.86)}
-      :root[data-theme="light"]{color-scheme:light;--bg:#F1E9FF;--bg2:#E8DBFF;--bg3:#DCCBFA;--surf:#FFFAFF;--ac:#6D28D9;--ac2:#7C3AED;--hi:#6D28D9;--tx:#211438;--tx2:#574A6D;--line:#D6C3F5;--glass:rgba(255,250,255,.92)}
-      body{background:radial-gradient(ellipse at 12% 8%,rgba(124,58,237,.22),transparent 38%),radial-gradient(ellipse at 90% 46%,rgba(168,85,247,.16),transparent 34%),var(--bg);background-attachment:fixed;color:var(--tx)}
+      :root[data-theme="dark"]{color-scheme:dark;--bg:#111113;--bg2:#1B1B1F;--bg3:#26262B;--surf:#202024;--ac:#9CA3AF;--ac2:#E5E7EB;--hi:#D1D5DB;--tx:#F9FAFB;--tx2:#D1D5DB;--line:rgba(212,212,216,.2);--glass:rgba(24,24,27,.9)}
+      :root[data-theme="light"]{color-scheme:light;--bg:#F7F7F5;--bg2:#EEEEED;--bg3:#E5E5E4;--surf:#FFFFFF;--ac:#4B5563;--ac2:#111827;--hi:#374151;--tx:#171717;--tx2:#52525B;--line:#D4D4D8;--glass:rgba(255,255,255,.9)}
+      body{background:radial-gradient(ellipse at 12% 8%,rgba(107,114,128,.09),transparent 38%),radial-gradient(ellipse at 90% 46%,rgba(75,85,99,.07),transparent 34%),var(--bg);background-attachment:fixed;color:var(--tx)}
       .logo{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
       .logo img{display:block;width:40px;height:40px;object-fit:contain;border-radius:8px}
       :root[data-theme="light"] header .logo img{filter:brightness(.35)}
