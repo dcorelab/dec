@@ -31,16 +31,8 @@ export async function GET() {
   const html = source
     .replace("</head>", `${branding}\n</head>`)
     .replace(
-      '<a class="logo" href="#home" aria-label="Dcore Lab home">Dcore<i>Lab</i></a>',
-      '<a class="logo" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""><span>Dcore<i>Lab</i></span></a>',
-    )
-    .replace(
       '<div class="wm" aria-hidden="true">Dcore Lab</div>',
       '<div class="wm" aria-hidden="true"><img src="/assets/logo.png" alt=""></div>',
-    )
-    .replace(
-      '<footer><div class="wrap">',
-      '<footer><div class="wrap"><a class="brand-footer" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""><span>Dcore Lab</span></a>',
     );
 
   return new Response(html, {
