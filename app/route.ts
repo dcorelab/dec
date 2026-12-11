@@ -11,11 +11,11 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   const source = await readFile(join(process.cwd(), "index.html"), "utf8");
   const branding = `
-    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
-    <link rel="apple-touch-icon" href="/assets/logo.svg">
-    <meta property="og:image" content="https://dcorelab.com/assets/logo.svg">
+    <link rel="icon" type="image/png" href="/assets/logo.png">
+    <link rel="apple-touch-icon" href="/assets/logo.png">
+    <meta property="og:image" content="https://dcorelab.com/assets/logo.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:image" content="https://dcorelab.com/assets/logo.svg">
+    <meta name="twitter:image" content="https://dcorelab.com/assets/logo.png">
     <style id="dcore-branding">
       :root[data-theme="dark"]{color-scheme:dark;--bg:#05070D;--bg2:#0B1120;--surf:#111827;--tx:#FFFFFF;--tx2:#CBD5E1;--line:rgba(139,92,246,.2);--glass:rgba(11,17,32,.88)}
       :root[data-theme="light"]{color-scheme:light;--bg:#FDFBFF;--bg2:#F1ECFF;--bg3:#E8F1FF;--surf:#FFFFFF;--tx:#090D16;--tx2:#475569;--line:#E1D9F5;--glass:rgba(255,255,255,.92)}
@@ -31,15 +31,15 @@ export async function GET() {
     .replace("</head>", `${branding}\n</head>`)
     .replace(
       '<a class="logo" href="#home" aria-label="Dcore Lab home">Dcore<i>Lab</i></a>',
-      '<a class="logo" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.svg" alt=""><span>Dcore<i>Lab</i></span></a>',
+      '<a class="logo" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""><span>Dcore<i>Lab</i></span></a>',
     )
     .replace(
       '<div class="wm" aria-hidden="true">Dcore Lab</div>',
-      '<div class="wm" aria-hidden="true"><img src="/assets/logo.svg" alt=""></div>',
+      '<div class="wm" aria-hidden="true"><img src="/assets/logo.png" alt=""></div>',
     )
     .replace(
       '<footer><div class="wrap">',
-      '<footer><div class="wrap"><a class="brand-footer" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.svg" alt=""><span>Dcore Lab</span></a>',
+      '<footer><div class="wrap"><a class="brand-footer" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""><span>Dcore Lab</span></a>',
     );
 
   return new Response(html, {
