@@ -28,9 +28,34 @@ main{overflow-x:clip}.curl{position:relative;z-index:1;overflow:hidden;backgroun
 footer{position:relative;z-index:1;overflow:hidden;background:#0B1120;border-top:1px solid var(--line);padding:80px 0 24px;color:var(--tx2);font-size:14px}.fcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:32px 36px;margin-bottom:64px;border:1px solid var(--line);border-radius:16px}.fcta h3{font-size:28px;color:var(--tx)}.fl{max-width:34ch;margin:14px 0 0;line-height:1.6}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}@media(max-width:800px){.fg{grid-template-columns:1fr 1fr}}footer b{color:var(--tx);display:block;margin-bottom:8px;font-family:'Space Grotesk'}footer a{display:block;padding:2px 0}.fb{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px}.wm{position:relative;z-index:1;overflow:hidden;font:700 clamp(64px,17vw,240px)/.9 'Space Grotesk';letter-spacing:-.05em;text-align:center;background:linear-gradient(90deg,#7C3AED,#2563EB 40%,#06B6D4 65%,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent;padding:24px 0 8px;white-space:nowrap}
 .fm label{display:block;margin-bottom:14px;font:600 13px Manrope;color:var(--tx2)}.fm input,.fm select,.fm textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;font:400 15px Inter}.fm textarea{resize:vertical}.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.f2{grid-template-columns:1fr}}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.fm .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.err{color:#DC2626;min-height:22px;margin:4px 0 12px!important;font-size:14px}.hl{opacity:0;transform:translateY(14px);animation:in .8s .1s forwards}@keyframes in{to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hl{opacity:1;transform:none}}
 </style>
+<style id="purple-particles-footer">
+:root{--bg:#10091D;--bg2:#190C2A;--bg3:#24113D;--surf:#1C1230;--ac:#8B5CF6;--ac2:#A78BFA;--hi:#D8C6FF;--tx2:#E0D6EF;--line:rgba(196,164,255,.2);--glass:rgba(24,13,43,.86)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F1E9FF;--bg2:#E8DBFF;--bg3:#DCCBFA;--surf:#FFFAFF;--ac:#6D28D9;--ac2:#7C3AED;--hi:#6D28D9;--tx:#211438;--tx2:#574A6D;--line:#D6C3F5;--glass:rgba(255,250,255,.92)}}
+:root[data-theme="dark"]{--bg:#10091D;--bg2:#190C2A;--bg3:#24113D;--surf:#1C1230;--ac:#8B5CF6;--ac2:#A78BFA;--hi:#D8C6FF;--line:rgba(196,164,255,.2);--glass:rgba(24,13,43,.86)}
+:root[data-theme="light"]{--bg:#F1E9FF;--bg2:#E8DBFF;--bg3:#DCCBFA;--surf:#FFFAFF;--ac:#6D28D9;--ac2:#7C3AED;--hi:#6D28D9;--tx:#211438;--tx2:#574A6D;--line:#D6C3F5;--glass:rgba(255,250,255,.92)}
+body{background:radial-gradient(ellipse at 12% 8%,rgba(124,58,237,.22),transparent 38%),radial-gradient(ellipse at 90% 46%,rgba(168,85,247,.16),transparent 34%),var(--bg);background-attachment:fixed;color:var(--tx)}
+.bgfx i:nth-child(1){background:#8B5CF6;opacity:.28}.bgfx i:nth-child(2){background:#6D28D9;opacity:.24}.bgfx i:nth-child(3){background:#C084FC;opacity:.2}
+#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.site-footer{position:relative;isolation:isolate;z-index:1;overflow:hidden;padding:76px 0 24px;color:var(--tx2);font-size:14px;background:linear-gradient(145deg,#160B26 0%,#1D0D33 55%,#12091F 100%);border-top:1px solid rgba(196,164,255,.24)}
+.site-footer:before{content:"";position:absolute;z-index:-1;width:460px;height:300px;right:-120px;top:-190px;border-radius:50%;background:#7C3AED;filter:blur(100px);opacity:.28}
+.footer-cta{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;padding:clamp(24px,4vw,40px);margin-bottom:56px;border:1px solid rgba(216,198,255,.28);border-radius:24px;background:linear-gradient(120deg,rgba(139,92,246,.2),rgba(255,255,255,.035));box-shadow:0 24px 70px rgba(5,2,14,.22)}
+.footer-cta h3{font-size:clamp(24px,3vw,34px);color:#fff;margin-bottom:10px}.footer-cta p{margin:0;color:#D8CDEA}
+.footer-main{display:grid;grid-template-columns:1.55fr repeat(3,minmax(120px,1fr));gap:36px;padding:8px 0 48px}
+.footer-brand{max-width:320px}.brand-footer{display:inline-flex;align-items:center;justify-content:center;width:68px;height:68px;margin-bottom:12px;border:1px solid rgba(216,198,255,.24);border-radius:18px;background:rgba(255,255,255,.06)}
+.brand-footer img{display:block;width:48px;height:48px;object-fit:contain}
+.footer-brand .fl{max-width:34ch;margin:8px 0 0;line-height:1.7;color:#C9BEDB}
+.footer-links{display:flex;flex-direction:column;align-items:flex-start;gap:0}.footer-links h3{margin:7px 0 15px;color:#F4EEFF;font:700 14px Manrope,system-ui,sans-serif;letter-spacing:.04em}
+.footer-links a{display:block;width:fit-content;padding:5px 0;color:#C9BEDB;transition:color .18s ease,transform .18s ease}
+.footer-links a:hover{color:#fff;transform:translateX(3px)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid rgba(216,198,255,.18);font-size:13px;color:#BEB1D2}
+.footer-bottom p{margin:0}.footer-bottom .btn{display:inline-flex;color:#F4EEFF;border-color:rgba(216,198,255,.28);background:rgba(139,92,246,.16)}
+@media(max-width:800px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
+@media(max-width:560px){.site-footer{padding-top:56px}.footer-cta{align-items:flex-start;margin-bottom:40px}.footer-cta .row{width:100%}.footer-main{grid-template-columns:1fr 1fr;gap:24px 16px}.footer-brand{grid-column:1/-1}.brand-footer img{width:42px;height:42px}.footer-bottom{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.footer-links a{transition:none}}
+</style>
 </head>
 <body>
-<div class="bgfx" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="bgfx" aria-hidden="true"><canvas id="particles"></canvas><i></i><i></i><i></i></div>
 <header>
 <a class="logo" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""></a>
 <nav id="nav" aria-label="Main">
@@ -74,7 +99,72 @@ footer{position:relative;z-index:1;overflow:hidden;background:#0B1120;border-top
 <div class="view" id="v-legal" data-t="Legal" hidden><section class="pg hero ph"><div class="wrap"><h1>Legal</h1><p class="lead">Privacy, terms and cookie information.</p></div></section><section class="sec"><div class="wrap"><div class="grid"><div class="bx"><h3>Privacy Policy</h3><p>Draft pending legal review.</p></div><div class="bx"><h3>Terms and Conditions</h3><p>Draft pending legal review.</p></div><div class="bx"><h3>Cookie Policy</h3><p>Draft pending legal review.</p></div></div></div></section></div>
 </main>
 <div class="wm" aria-hidden="true">Dcore Lab</div>
-<footer><div class="wrap"><div class="fcta"><div><h3>Ready to build something?</h3><p>Tell us about your project and we will reply with next steps.</p></div><div class="row"><a class="btn p" href="#contact">Start a Project</a><a class="btn w" href="#contact">Book a Consultation</a></div></div><div class="fg"><div><a class="brand-footer" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""></a><p class="fl">Engineering Ideas. Empowering Growth. Software, design and digital marketing under one roof.</p><p class="fl">Founder: Subhadip Dey</p></div><div><b>Explore</b><a href="#services">Services</a><a href="#industries">Industries</a><a href="#work">Our Work</a><a href="#pricing">Pricing</a></div><div><b>Company</b><a href="#about">About Us</a><a href="#insights">Insights</a><a href="#careers">Careers</a><a href="#contact">Contact Us</a></div><div><b>Resources</b><a href="#technologies">Technologies</a><a href="#legal">Privacy Policy</a><a href="#legal">Terms</a><a href="#legal">Cookie Policy</a></div></div><div class="fb"><span>© 2026 Dcore Lab. All rights reserved.</span><button class="btn" id="totop" type="button">Back to top ↑</button></div></div></footer>
+<footer class="site-footer">
+  <div class="wrap">
+    <section class="footer-cta" aria-labelledby="footer-title">
+      <div><h3 id="footer-title">Ready to build something?</h3><p>Tell us about your project and we will reply with next steps.</p></div>
+      <div class="row"><a class="btn p" href="#contact">Start a Project</a><a class="btn w" href="#contact">Book a Consultation</a></div>
+    </section>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand-footer" href="#home" aria-label="Dcore Lab home"><img src="/assets/logo.png" alt=""></a>
+        <p class="fl">Engineering Ideas. Empowering Growth. Software, design and digital marketing under one roof.</p>
+        <p class="fl">Founder: Subhadip Dey</p>
+      </div>
+      <nav class="footer-links" aria-label="Explore"><h3>Explore</h3><a href="#services">Services</a><a href="#industries">Industries</a><a href="#work">Our Work</a><a href="#pricing">Pricing</a></nav>
+      <nav class="footer-links" aria-label="Company"><h3>Company</h3><a href="#about">About Us</a><a href="#insights">Insights</a><a href="#careers">Careers</a><a href="#contact">Contact Us</a></nav>
+      <nav class="footer-links" aria-label="Resources"><h3>Resources</h3><a href="#technologies">Technologies</a><a href="#legal">Privacy Policy</a><a href="#legal">Terms</a><a href="#legal">Cookie Policy</a></nav>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Dcore Lab. All rights reserved.</p><button class="btn" id="totop" type="button">Back to top ↑</button></div>
+  </div>
+</footer>
+<script>
+(function(){
+  var canvas=document.getElementById('particles'),context=canvas&&canvas.getContext('2d');
+  if(!canvas||!context)return;
+  var particles=[],width=0,height=0,frame=0,reduced=window.matchMedia('(prefers-reduced-motion: reduce)'),visible=!document.hidden;
+  function makeParticle(){return{x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random(),speed:.00045+Math.random()*.0007}}
+  function resize(){
+    var ratio=Math.min(window.devicePixelRatio||1,1.5);
+    width=window.innerWidth;height=window.innerHeight;
+    canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
+    context.setTransform(ratio,0,0,ratio,0,0);
+    var count=Math.min(110,Math.max(36,Math.floor(width*height/15000)));
+    particles=Array.from({length:count},makeParticle);
+    draw();
+  }
+  function project(p){
+    var scale=0.45/(.22+p.z);
+    return{x:width/2+p.x*width*.42*scale,y:height/2+p.y*height*.42*scale,r:.7+(1-p.z)*1.5,depth:1-p.z};
+  }
+  function draw(){
+    context.clearRect(0,0,width,height);
+    var points=particles.map(project);
+    for(var i=0;i<points.length;i++){
+      var point=points[i];
+      for(var j=i+1;j<points.length;j++){
+        var other=points[j],dx=point.x-other.x,dy=point.y-other.y,distance=Math.sqrt(dx*dx+dy*dy);
+        if(distance<105){
+          context.strokeStyle='rgba(196,164,255,'+((1-distance/105)*Math.min(point.depth,other.depth)*.32)+')';
+          context.lineWidth=.7;context.beginPath();context.moveTo(point.x,point.y);context.lineTo(other.x,other.y);context.stroke();
+        }
+      }
+      context.beginPath();context.arc(point.x,point.y,point.r,0,Math.PI*2);
+      context.fillStyle='rgba(226,210,255,'+(.22+point.depth*.62)+')';context.fill();
+    }
+  }
+  function animate(){
+    if(!visible||reduced.matches)return;
+    particles.forEach(function(p){p.z-=p.speed;if(p.z<0)p.z=1});
+    draw();frame=window.requestAnimationFrame(animate);
+  }
+  function start(){window.cancelAnimationFrame(frame);if(visible&&!reduced.matches)frame=window.requestAnimationFrame(animate);else draw()}
+  window.addEventListener('resize',resize,{passive:true});
+  document.addEventListener('visibilitychange',function(){visible=!document.hidden;start()});
+  reduced.addEventListener('change',start);
+  resize();start();
+})();
+</script>
 <script>
 (function(){var root=document.documentElement,$=function(i){return document.getElementById(i)};try{root.dataset.theme=localStorage.getItem('dl-theme')||'light'}catch(e){root.dataset.theme='light'}$('theme').onclick=function(){var n=getComputedStyle(root).colorScheme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('dl-theme',n)}catch(e){}};var nav=$('nav'),bg=$('bg'),mb=$('mb'),dd=$('dd');function closeAll(){nav.classList.remove('open');dd.classList.remove('open');bg.setAttribute('aria-expanded','false');mb.setAttribute('aria-expanded','false')}bg.onclick=function(){nav.classList.toggle('open');bg.setAttribute('aria-expanded',nav.classList.contains('open'))};mb.onclick=function(e){e.stopPropagation();dd.classList.toggle('open');mb.setAttribute('aria-expanded',dd.classList.contains('open'))};document.addEventListener('click',function(e){if(!e.target.closest('.more'))dd.classList.remove('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
 var views=[].slice.call(document.querySelectorAll('.view')),links=[].slice.call(document.querySelectorAll('[data-r]'));function route(){var v=$('v-'+(location.hash||'#home').slice(1))||$('v-home'),h=v.id.slice(2);views.forEach(function(x){x.hidden=x!==v});links.forEach(function(a){if(a.dataset.r===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.title=(h==='home'?'Dcore Lab':v.dataset.t+' | Dcore Lab');closeAll();scrollTo(0,0);curlAll()}addEventListener('hashchange',route);
