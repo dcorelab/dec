@@ -21,11 +21,12 @@ export async function GET() {
       :root[data-theme="light"]{color-scheme:light;--bg:#FDFBFF;--bg2:#F1ECFF;--bg3:#E8F1FF;--surf:#FFFFFF;--tx:#090D16;--tx2:#475569;--line:#E1D9F5;--glass:rgba(255,255,255,.92)}
       body{background:var(--bg);color:var(--tx)}
       .logo{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
-      .logo img{display:block;width:34px;height:34px;object-fit:contain;border-radius:8px}
+      .logo img{display:block;width:40px;height:40px;object-fit:contain;border-radius:8px}
+      :root[data-theme="light"] header .logo img{filter:brightness(.35)}
       .brand-footer{display:inline-flex;align-items:center;gap:12px;margin-bottom:24px;color:var(--tx);font:700 20px/1.2 Manrope,system-ui,sans-serif}
       .brand-footer img{display:block;width:48px;height:48px;object-fit:contain;border-radius:10px}
       .wm img{display:block;width:clamp(140px,20vw,240px);height:auto;opacity:.16}
-      @media(max-width:600px){.logo img{width:30px;height:30px}.brand-footer img{width:42px;height:42px}}
+      @media(max-width:600px){.logo img{width:36px;height:36px}.brand-footer img{width:42px;height:42px}}
     </style>`;
   const html = source
     .replace("</head>", `${branding}\n</head>`)
